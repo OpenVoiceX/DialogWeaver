@@ -1,5 +1,46 @@
+<!-- GSSoC banner and project insights for DialogWeaver -->
+<h1 align="center">
+  <img width="64" height="64" alt="DialogWeaver Logo" src="docs/logo.jpg"/>
+  <br>
+  DialogWeaver
+</h1>
+
 <p align="center">
-  <img src="https://github.com/Hiteshydv001/DialogWeaver/blob/main/docs/logo.jpg" alt="DialogWeaver Logo" width="400">
+  <b>This project is now OFFICIALLY accepted for:</b>
+</p>
+
+<div align="center">
+  <img src="docs/gssoc.png" alt="GSSOC" width="80%">
+</div>
+
+<table align="center">
+    <thead align="center">
+        <tr>
+            <td><b>🌟 Stars</b></td>
+            <td><b>🍴 Forks</b></td>
+            <td><b>🐛 Issues</b></td>
+            <td><b>🔔 Open PRs</b></td>
+            <td><b>🔕 Closed PRs</b></td>
+            <td><b>🛠️ Languages</b></td>
+            <td><b>👥 Contributors</b></td>
+        </tr>
+     </thead>
+    <tbody>
+         <tr>
+            <td><img alt="Stars" src="https://img.shields.io/github/stars/OpenVoiceX/DialogWeaver?style=flat&logo=github"/></td>
+            <td><img alt="Forks" src="https://img.shields.io/github/forks/OpenVoiceX/DialogWeaver?style=flat&logo=github"/></td>
+            <td><img alt="Issues" src="https://img.shields.io/github/issues/OpenVoiceX/DialogWeaver?style=flat&logo=github"/></td>
+            <td><img alt="Open PRs" src="https://img.shields.io/github/issues-pr/OpenVoiceX/DialogWeaver?style=flat&logo=github"/></td>
+            <td><img alt="Closed PRs" src="https://img.shields.io/github/issues-pr-closed/OpenVoiceX/DialogWeaver?style=flat&color=critical&logo=github"/></td>
+            <td><img alt="Languages Count" src="https://img.shields.io/github/languages/count/OpenVoiceX/DialogWeaver?style=flat&color=green&logo=github"></td>
+            <td><img alt="Contributors Count" src="https://img.shields.io/github/contributors/OpenVoiceX/DialogWeaver?style=flat&color=blue&logo=github"/></td>
+        </tr>
+    </tbody>
+</table>
+
+
+<p align="center">
+  <img src="docs/logo.jpg" alt="DialogWeaver Logo" width="400">
 </p>
 
 <h1 align="center">DialogWeaver</h1>
