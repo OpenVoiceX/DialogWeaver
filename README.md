@@ -89,7 +89,7 @@ DialogWeaver is built as a modern, service-oriented monorepo. This design provid
 ---
 📁 Project Structure
 ```
-📦 Hiteshydv001
+📦 DialogWeaver
 ├─ 📂 .github                   # GitHub configurations and automation
 │  ├─ 📂 ISSUE_TEMPLATE         # Templates for reporting issues (bugs, features)
 │  └─ 📂 workflows              # GitHub Actions workflows (CI/CD, automated tests)
@@ -178,6 +178,7 @@ Please read our **[CONTRIBUTING.md](CONTRIBUTING.md)** to get started with the d
 ## License
 
 This project is licensed under the MIT License - see the **[LICENSE](LICENSE)** file for details.
+
 
 
 
